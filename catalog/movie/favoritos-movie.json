@@ -1,0 +1,365 @@
+{
+ "metas": [
+  {
+   "id": "tt32792934",
+   "type": "movie",
+   "name": "The Plague",
+   "poster": "https://images.metahub.space/poster/medium/tt32792934/img",
+   "background": "https://images.metahub.space/background/medium/tt32792934/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "description": "Tween socialmente torpe en campamento de waterpolo; ansiedad y terror psicológico; dirección Charlie Polinger."
+  },
+  {
+   "id": "tt38973703",
+   "type": "movie",
+   "name": "En nombre de otro",
+   "poster": "https://images.metahub.space/poster/medium/tt38973703/img",
+   "background": "https://images.metahub.space/background/medium/tt38973703/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "description": "Thriller protagonizado por Eduard Fernández; joyaza total\" que alabar repetidamente.\""
+  },
+  {
+   "id": "tt36413910",
+   "type": "movie",
+   "name": "Mosquito Bowl: Un partido en plena guerra",
+   "poster": "https://images.metahub.space/poster/medium/tt36413910/img",
+   "background": "https://images.metahub.space/background/medium/tt36413910/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "description": "Serie realista bélica de Peter Berg sobre jugadores de fútbol americano que se alisten en los Marines tras Pearl Harbor."
+  },
+  {
+   "id": "tt27672817",
+   "type": "movie",
+   "name": "Viene y va",
+   "poster": "https://images.metahub.space/poster/medium/tt27672817/img",
+   "background": "https://images.metahub.space/background/medium/tt27672817/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "description": "De la treadmill de 9 películas en Netflix; título repetido en hilo [64]."
+  },
+  {
+   "id": "tt37803364",
+   "type": "movie",
+   "name": "Un amor posible / Possible Love",
+   "poster": "https://images.metahub.space/poster/medium/tt37803364/img",
+   "background": "https://images.metahub.space/background/medium/tt37803364/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "description": "De Lee Chang-dong (Burning\"); pareja en crisis tras un despido y encuentros con documentalistas.\""
+  },
+  {
+   "id": "tt50986427",
+   "type": "movie",
+   "name": "Marcos: Otro mundo es posible",
+   "poster": "https://images.metahub.space/poster/medium/tt50986427/img",
+   "background": "https://images.metahub.space/background/medium/tt50986427/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "description": "Sobre el Subcomandante Marcos y el EZLN; documental de Diego Enrique Osorno."
+  },
+  {
+   "id": "tt14413964",
+   "type": "movie",
+   "name": "Hermanastras",
+   "poster": "https://images.metahub.space/poster/medium/tt14413964/img",
+   "background": "https://images.metahub.space/background/medium/tt14413964/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "description": "Comedia de acción donde Lilith roba la varita al Hada Madrina; Ali Wong, Amanda Seyfried, Stephanie Hsu."
+  },
+  {
+   "id": "tt42055039",
+   "type": "movie",
+   "name": "La voz quebrada",
+   "poster": "https://images.metahub.space/poster/medium/tt42055039/img",
+   "background": "https://images.metahub.space/background/medium/tt42055039/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "description": "Documental de Manuel Menchón sobre los últimos amores de Federico García Lorca y el silencio de su asesinato."
+  },
+  {
+   "id": "tt26675379",
+   "type": "movie",
+   "name": "Vitória",
+   "poster": "https://images.metahub.space/poster/medium/tt26675379/img",
+   "background": "https://images.metahub.space/background/medium/tt26675379/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "description": "Senhora solitária que filma traficantes de su vizinhança; brasileña con Fernanda Montenegro."
+  },
+  {
+   "id": "tt18270542",
+   "type": "movie",
+   "name": "Ray Gunn",
+   "poster": "https://images.metahub.space/poster/medium/tt18270542/img",
+   "background": "https://images.metahub.space/background/medium/tt18270542/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "description": "Parte del hilo de 9 películas en Netflix; [64]."
+  },
+  {
+   "id": "tt36482679",
+   "type": "movie",
+   "name": "El único carterista vivo de Nueva York",
+   "poster": "https://images.metahub.space/poster/medium/tt36482679/img",
+   "background": "https://images.metahub.space/background/medium/tt36482679/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "description": "John Turturro como carterista; hurto a la persona equivocada en 90 minutos."
+  },
+  {
+   "id": "tt6218358",
+   "type": "movie",
+   "name": "Calibre",
+   "poster": "https://images.metahub.space/poster/medium/tt6218358/img",
+   "background": "https://images.metahub.space/background/medium/tt6218358/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "description": "Cacería en Highlands escocesas con Jack Lowden y Martin McCann; acaba en tragedia."
+  },
+  {
+   "id": "tt15181326",
+   "type": "movie",
+   "name": "La Negociación",
+   "poster": "https://images.metahub.space/poster/medium/tt15181326/img",
+   "background": "https://images.metahub.space/background/medium/tt15181326/img",
+   "posterShape": "poster",
+   "releaseInfo": "2025",
+   "description": "Caso real de Gus Van Sant; hombre endeudado planea algo contra su acreedor; Al Pacino, Bill Skarsgård."
+  },
+  {
+   "id": "tt38632412",
+   "type": "movie",
+   "name": "5 minutos más / Cinco minutos más",
+   "poster": "https://images.metahub.space/poster/medium/tt38632412/img",
+   "background": "https://images.metahub.space/background/medium/tt38632412/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "description": "Pareja en crisis en casa aislada; mundo entra en bucle temporal de cinco minutos; dir. Javier Ruiz Caldera."
+  },
+  {
+   "id": "tt0077416",
+   "type": "movie",
+   "name": "The Deer Hunter",
+   "poster": "https://images.metahub.space/poster/medium/tt0077416/img",
+   "background": "https://images.metahub.space/background/medium/tt0077416/img",
+   "posterShape": "poster",
+   "releaseInfo": "1978",
+   "description": "Michael Cimino; drama sobre la guerra de Vietnam."
+  },
+  {
+   "id": "tt37510326",
+   "type": "movie",
+   "name": "The Social Reckoning",
+   "poster": "https://images.metahub.space/poster/medium/tt37510326/img",
+   "background": "https://images.metahub.space/background/medium/tt37510326/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "description": "Dir. Aaron Sorkin; Jeremy Allen White, Mikey Madison, Jeremy Strong. También aparece en hilo [387]."
+  },
+  {
+   "id": "tt32358390",
+   "type": "movie",
+   "name": "The Cycle / El Ciclo",
+   "poster": "https://images.metahub.space/poster/medium/tt32358390/img",
+   "background": "https://images.metahub.space/background/medium/tt32358390/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "description": "Forense descubre el cadáver de su padre desaparecido 36 años atrás; Deborah Ann Woll."
+  },
+  {
+   "id": "tt5246700",
+   "type": "movie",
+   "name": "How It Ends / Cómo termina",
+   "poster": "https://images.metahub.space/poster/medium/tt5246700/img",
+   "background": "https://images.metahub.space/background/medium/tt5246700/img",
+   "posterShape": "poster",
+   "releaseInfo": "2018",
+   "description": "Hombre cruza un país en caos con su suegro para llegar a su pareja embarazada; Theo James, Forest Whitaker."
+  },
+  {
+   "id": "tt29634374",
+   "type": "movie",
+   "name": "Above the Below",
+   "poster": "https://images.metahub.space/poster/medium/tt29634374/img",
+   "background": "https://images.metahub.space/background/medium/tt29634374/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "description": "Idris Elba co-dirige; tres astronautas atrapados en cápsula en fondo marino tras desastre en espacio."
+  },
+  {
+   "id": "tt45368240",
+   "type": "movie",
+   "name": "You Can See Everything",
+   "poster": "https://images.metahub.space/poster/medium/tt45368240/img",
+   "background": "https://images.metahub.space/background/medium/tt45368240/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "description": "Sobre Elizabeth Holmes; duelo psicológico; nominado al Oscar."
+  },
+  {
+   "id": "tt1259521",
+   "type": "movie",
+   "name": "La cabaña en el bosque (The Cabin in the Woods)",
+   "poster": "https://images.metahub.space/poster/medium/tt1259521/img",
+   "background": "https://images.metahub.space/background/medium/tt1259521/img",
+   "posterShape": "poster",
+   "releaseInfo": "2012",
+   "description": "Meta-terra de Drew Goddard/Joss Whedon."
+  },
+  {
+   "id": "tt34379051",
+   "type": "movie",
+   "name": "By Any Means",
+   "poster": "https://images.metahub.space/poster/medium/tt34379051/img",
+   "background": "https://images.metahub.space/background/medium/tt34379051/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "description": "Mark Wahlberg; colaboración mafioso Greg Scarpa con FBI en Mississippi 1966."
+  },
+  {
+   "id": "tt27369017",
+   "type": "movie",
+   "name": "Hope",
+   "poster": "https://images.metahub.space/poster/medium/tt27369017/img",
+   "background": "https://images.metahub.space/background/medium/tt27369017/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "description": "Coreana de Na Hong-jin; con Michael Fassbender y Alicia Vikander; incidente cerca de la DMZ."
+  },
+  {
+   "id": "tt7294150",
+   "type": "movie",
+   "name": "The Eight Hundred / Los 800",
+   "poster": "https://images.metahub.space/poster/medium/tt7294150/img",
+   "background": "https://images.metahub.space/background/medium/tt7294150/img",
+   "posterShape": "poster",
+   "releaseInfo": "2020",
+   "description": "China 2020; censura propia del gobierno; gran éxito de taquilla."
+  },
+  {
+   "id": "tt0058578",
+   "type": "movie",
+   "name": "The 7 Up series",
+   "poster": "https://images.metahub.space/poster/medium/tt0058578/img",
+   "background": "https://images.metahub.space/background/medium/tt0058578/img",
+   "posterShape": "poster",
+   "releaseInfo": "1964",
+   "description": "Sigue a niños desde 1964 hasta los 70 años (entrevistas cada 7 años)."
+  },
+  {
+   "id": "tt36586020",
+   "type": "movie",
+   "name": "Other Mommy",
+   "poster": "https://images.metahub.space/poster/medium/tt36586020/img",
+   "background": "https://images.metahub.space/background/medium/tt36586020/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "description": "De James Wan y Rob Shelley; Jessica Chastain doble papel; entidad que se parece a la madre."
+  },
+  {
+   "id": "tt36351791",
+   "type": "movie",
+   "name": "Las ciegas hormigas (Blind Ants)",
+   "poster": "https://images.metahub.space/poster/medium/tt36351791/img",
+   "background": "https://images.metahub.space/background/medium/tt36351791/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "description": "Basco 1935; tormenta hunde barco inglés; familia y carbón; festival San Sebastián."
+  },
+  {
+   "id": "tt7734244",
+   "type": "movie",
+   "name": "El árbol muy muy lejano",
+   "poster": "https://images.metahub.space/poster/medium/tt7734244/img",
+   "background": "https://images.metahub.space/background/medium/tt7734244/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "description": "Familia se muda a campiña inglesa; árbol mágico y habitantes extraordinarios; decine21."
+  },
+  {
+   "id": "tt32268691",
+   "type": "movie",
+   "name": "Onslaught",
+   "poster": "https://images.metahub.space/poster/medium/tt32268691/img",
+   "background": "https://images.metahub.space/background/medium/tt32268691/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "description": "Madre en complejo casas móviles protege familia de soldados genéticamente modificados."
+  },
+  {
+   "id": "tt5215952",
+   "type": "movie",
+   "name": "El Extraño / The Wailing",
+   "poster": "https://images.metahub.space/poster/medium/tt5215952/img",
+   "background": "https://images.metahub.space/background/medium/tt5215952/img",
+   "posterShape": "poster",
+   "releaseInfo": "2016",
+   "description": "Na Hong-jin; pueblo rural sacudido por salvajes asesinatos misteriosos; 99% Rotten Tomatoes."
+  },
+  {
+   "id": "tt27196021",
+   "type": "movie",
+   "name": "Small Things Like These",
+   "poster": "https://images.metahub.space/poster/medium/tt27196021/img",
+   "background": "https://images.metahub.space/background/medium/tt27196021/img",
+   "posterShape": "poster",
+   "releaseInfo": "2024",
+   "description": "Cillian Murphy; basada en novela Claire Keegan; ambientada navideña."
+  },
+  {
+   "id": "tt35511966",
+   "type": "movie",
+   "name": "La bola negra",
+   "poster": "https://images.metahub.space/poster/medium/tt35511966/img",
+   "background": "https://images.metahub.space/background/medium/tt35511966/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "description": "Inspirada en obra inacabada de Lorca; tres generaciones hombres 1932/1937/2017; Penélope Cruz, Guitarricadelafuente, Miguel Bernardeau."
+  },
+  {
+   "id": "tt36646880",
+   "type": "movie",
+   "name": "Cuentos Paralelos",
+   "poster": "https://images.metahub.space/poster/medium/tt36646880/img",
+   "background": "https://images.metahub.space/background/medium/tt36646880/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "description": "Francesa Asghar Farhadi; escritora famosa espía a vecinos para inspirarse."
+  },
+  {
+   "id": "tt1361835",
+   "type": "movie",
+   "name": "The Silence",
+   "poster": "https://images.metahub.space/poster/medium/tt1361835/img",
+   "background": "https://images.metahub.space/background/medium/tt1361835/img",
+   "posterShape": "poster",
+   "releaseInfo": "2010",
+   "description": "Thriller psicológico; asesinato que se repite 23 años después; primera película director de Dark."
+  },
+  {
+   "id": "tt37897225",
+   "type": "movie",
+   "name": "Blue Box",
+   "poster": "https://images.metahub.space/poster/medium/tt37897225/img",
+   "background": "https://images.metahub.space/background/medium/tt37897225/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "description": "Thriller psicológico/romance; joven rico aislado en Patagonia; app de citas; conoce a Lara."
+  },
+  {
+   "id": "tt6933238",
+   "type": "movie",
+   "name": "Unabomber",
+   "poster": "https://images.metahub.space/poster/medium/tt6933238/img",
+   "background": "https://images.metahub.space/background/medium/tt6933238/img",
+   "posterShape": "poster",
+   "releaseInfo": "2026",
+   "description": "Basada en hechos reales; Ted Kaczynski; experimentos psicológicos profesor Henry Murray; Joanne Miller FBI."
+  }
+ ],
+ "cacheMaxAge": 3600
+}
