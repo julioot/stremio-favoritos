@@ -1,0 +1,28 @@
+{
+  "id": "org.julioot.lista.favoritos",
+  "version": "1.0.0",
+  "name": "Favoritos",
+  "description": "Lista personal «Favoritos» · 75 títulos",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "favoritos-movie",
+      "name": "Favoritos · Películas"
+    },
+    {
+      "type": "series",
+      "id": "favoritos-series",
+      "name": "Favoritos · Series"
+    }
+  ],
+  "behaviorHints": {
+    "configurable": false
+  }
+}

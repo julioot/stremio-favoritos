@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Favoritos · lista para Stremio / Nuvio</title>
+<style>
+body{font-family:system-ui,sans-serif;background:#111822;color:#e8eef7;max-width:720px;margin:40px auto;padding:0 18px;line-height:1.5}
+h1{font-size:1.5rem} a.btn{display:inline-block;background:#6d5dfc;color:#fff;text-decoration:none;padding:12px 18px;border-radius:10px;margin:6px 8px 6px 0;font-weight:600}
+code{background:#1e2938;padding:2px 6px;border-radius:5px;word-break:break-all} .muted{color:#9fb0c7;font-size:.92rem}
+</style></head><body>
+<h1>Favoritos</h1>
+<p>Lista personal convertida en catálogo de Stremio / Nuvio. 36 películas y 39 series.</p>
+<p><a class="btn" id="stremio" href="#">Abrir en Stremio</a><a class="btn" id="nuvio" href="#">Abrir en Nuvio</a></p>
+<p class="muted">Si los botones no hacen nada, copia esta URL y pégala en Ajustes → Addons → Instalar desde URL:</p>
+<p><code id="url"></code></p>
+<script>
+const base = location.href.replace(/index\.html.*$/, '').replace(/\/?$/, '/');
+const manifest = base + 'manifest.json';
+url.textContent = manifest;
+stremio.href = 'stremio://' + manifest.replace(/^https?:\/\//, '');
+nuvio.href = 'nuvio://' + manifest.replace(/^https?:\/\//, '');
+</script></body></html>
